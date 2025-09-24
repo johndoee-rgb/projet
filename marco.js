@@ -1,1 +1,1 @@
-console.log("Marco? Polo!");
+console.log("Marco Polo");
